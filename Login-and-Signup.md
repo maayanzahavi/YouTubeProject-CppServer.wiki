@@ -4,7 +4,7 @@
 
 The following image illustrates the Login screen in the Android application:
 
-<img src="../images/loginAndroid.png" alt="Login in Android" width="400"/>
+![Login in Android](https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/images/loginAndroid.png)
 
 ## Web Login Screen
 
