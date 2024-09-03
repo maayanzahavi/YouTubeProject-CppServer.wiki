@@ -4,7 +4,7 @@
 
 The following image illustrates the Login screen in the Android application:
 
-![Login in Android](https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/images/loginAndroid.png)
+![Login in Android](https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/loginAndroid.png)
 
 ## Web Login Screen
 
