@@ -4,17 +4,17 @@
 
 The following image illustrates the Login screen in the Android application:
 
-![Login in Android](https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/loginAndroid.png)
+<img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/loginAndroid.png" alt="Login in Android" width="400"/>
 
 ## Web Login Screen
 
 The following images illustrate the Login screen on the web application:
 
 - Enter Email:
-  ![Login - Enter Email](../images/signInWebEmail.png)
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signInWebEmail.png" alt="Login - Enter Email" width="400"/>
 
 - Enter Password:
-  ![Login - Enter Password](../images/signInWebPassword.png)
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signInWebPassword.png" alt="Login - Enter Password" width="400"/>
 
 # Signup
 
@@ -23,30 +23,29 @@ The following images illustrate the Login screen on the web application:
 The following images illustrate the SignUp screen in the Android application:
 
 - Enter Full Name:
-  <img src="../images/signUpAnroidName.png" alt="SignUp - Enter Name" width="400"/>
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpAnroidName.png" alt="SignUp - Enter Name" width="400"/>
 
 - Enter Username:
-  <img src="../images/signUpAndroidUsername.png" alt="SignUp - Enter Username" width="400"/>
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpAndroidUsername.png" alt="SignUp - Enter Username" width="400"/>
 
 - Enter Password:
-  <img src="../images/signUpAndroidPassword.png" alt="SignUp - Enter Password" width="400"/>
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpAndroidPassword.png" alt="SignUp - Enter Password" width="400"/>
 
 - Enter Display Name:
-  <img src="../images/signUpAndroidDisplayName.png" alt="SignUp - Enter Display Name" width="400"/>
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpAndroidDisplayName.png" alt="SignUp - Enter Display Name" width="400"/>
 
 ## Web SignUp Screen
 
 The following images illustrate the SignUp screen on the web application:
 
 - Enter Full Name:
-  ![SignUp - Enter Name](../images/signUpWebName.PNG)
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpWebName.PNG" alt="SignUp - Enter Name" width="400"/>
 
 - Enter UserName:
-  ![SignUp - Enter Email](../images/signUpWebEmail.png)
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpWebEmail.png" alt="SignUp - Enter Email" width="400"/>
 
 - Enter Password:
-  ![SignUp - Enter Password](../images/signUpWebPassword.png)
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/signUpWebPassword.png" alt="SignUp - Enter Password" width="400"/>
 
 - Enter DisplayName:
- ![SignUp - Enter Password](../images/SignUpWebDisplayName.PNG)
-
+  <img src="https://raw.githubusercontent.com/maayanzahavi/YouTubeCppServer/main/wiki/images/SignUpWebDisplayName.PNG" alt="SignUp - Enter Display Name" width="400"/>
