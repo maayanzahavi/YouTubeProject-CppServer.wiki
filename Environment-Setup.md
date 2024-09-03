@@ -7,7 +7,7 @@ You can find the relevant repository [here](https://github.com/amitkarol/Android
 
 ### Run the relevant beckend servers
 
-1. Make sure your Node js server is up and running (see [here](./Nodejs.md)).
+1. Make sure your Node js server is up and running (see [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#node-js)).
 2. Make sure your C++ server is up and running (see [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#c-server)).
 
 ### Run the Android Application
@@ -58,7 +58,7 @@ Find the C++ server repository [here](https://github.com/maayanzahavi/YouTubeCpp
 
 ## Create a YouTube database
 1. Make sure you have `MongoDB Compass` installed on your computer. If not, you can download it [here](https://www.mongodb.com/try/download/compass).
-2. Follow [here](./Nodejs.md) to initialize the database (see branch `mainPart4`).
+2. Follow [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#node-js) to initialize the database (see branch `mainPart4`).
 # Node js
 
 ## Relevant repotitory
@@ -100,4 +100,4 @@ Find the C++ server repository [here](https://github.com/maayanzahavi/YouTubeCpp
 the React application is available [here](https://github.com/maayanzahavi/WebPart2-React.git) under branch `mainPart4`.
 
 ## Start the web application
-Follow [here](./Nodejs.md) to start the web application.
+Follow [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#node-js) to start the web application.
