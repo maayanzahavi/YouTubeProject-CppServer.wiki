@@ -8,7 +8,7 @@ You can find the relevant repository [here](https://github.com/amitkarol/Android
 ### Run the relevant beckend servers
 
 1. Make sure your Node js server is up and running (see [here](./Nodejs.md)).
-2. Make sure your C++ server is up and running (see [here](./CppServer.md)).
+2. Make sure your C++ server is up and running (see [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#c-server)).
 
 ### Run the Android Application
 
@@ -65,7 +65,7 @@ Find the C++ server repository [here](https://github.com/maayanzahavi/YouTubeCpp
  The Node js server can be found [here](https://github.com/maayanzahavi/WebPart2.git) under branch `mainPart4`.
 
 ## Run the server
-1. Make sure the C++ server is up and running (see [here](./CppServer.md)).
+1. Make sure the C++ server is up and running (see [here](https://github.com/maayanzahavi/YouTubeCppServer/wiki/Environment-Setup#c-server)).
 2. Clone the relevant repository to your computer.
 3. Open terminal in the cloned folder.
 4. Run __npm install__ to install dependencies.
