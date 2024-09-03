@@ -1,0 +1,52 @@
+#Login
+
+## Android Login Screen
+
+The following image illustrates the Login screen in the Android application:
+
+<img src="../images/loginAndroid.png" alt="Login in Android" width="400"/>
+
+## Web Login Screen
+
+The following images illustrate the Login screen on the web application:
+
+- Enter Email:
+  ![Login - Enter Email](../images/signInWebEmail.png)
+
+- Enter Password:
+  ![Login - Enter Password](../images/signInWebPassword.png)
+
+# Signup
+
+## Android SignUp Screen
+
+The following images illustrate the SignUp screen in the Android application:
+
+- Enter Full Name:
+  <img src="../images/signUpAnroidName.png" alt="SignUp - Enter Name" width="400"/>
+
+- Enter Username:
+  <img src="../images/signUpAndroidUsername.png" alt="SignUp - Enter Username" width="400"/>
+
+- Enter Password:
+  <img src="../images/signUpAndroidPassword.png" alt="SignUp - Enter Password" width="400"/>
+
+- Enter Display Name:
+  <img src="../images/signUpAndroidDisplayName.png" alt="SignUp - Enter Display Name" width="400"/>
+
+## Web SignUp Screen
+
+The following images illustrate the SignUp screen on the web application:
+
+- Enter Full Name:
+  ![SignUp - Enter Name](../images/signUpWebName.PNG)
+
+- Enter UserName:
+  ![SignUp - Enter Email](../images/signUpWebEmail.png)
+
+- Enter Password:
+  ![SignUp - Enter Password](../images/signUpWebPassword.png)
+
+- Enter DisplayName:
+ ![SignUp - Enter Password](../images/SignUpWebDisplayName.PNG)
+
